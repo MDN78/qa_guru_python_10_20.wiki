@@ -13,7 +13,7 @@ def post_reqres(url, **kwargs):
         allure.attach(body=curl, name="curl", attachment_type=allure.attachment_type.TEXT, extension='txt')
         return response
 ```  
-Так же можно получить ответ в виде json файла, для этого используем библиотеку `json` и функцию `json.dumps`  
+Так же можно получить ответ в виде json файла, для этого используем библиотеку `json` и функцию `json.dumps`, где `indent` - это количество отступов в json схеме  
 ```python
 allure.attach(body=json.dumps(response.json(), indent=4), name="response",
                       attachment_type=allure.attachment_type.JSON, extension='json')
