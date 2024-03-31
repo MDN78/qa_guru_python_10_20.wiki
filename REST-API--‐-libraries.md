@@ -18,4 +18,11 @@ def post_reqres(url, **kwargs):
 allure.attach(body=json.dumps(response.json(), indent=4), name="response",
                       attachment_type=allure.attachment_type.JSON, extension='json')
 ```  
+## Логирование консоли  
+Нужно добавить в конфигурационный файл следующие параметры:  
+```
+[pytest]
+log_cli = 1
+log_level = INFO
+```  
 
