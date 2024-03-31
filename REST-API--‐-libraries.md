@@ -36,11 +36,11 @@ log_cli_level = "INFO"
 Если хочется чтобы выводилась вся инфа то надо ставить уровень `log_cli_level = "DEBUG"`  
 Так можем регулировать печать тех логов которые нужны через файлы `pytest.ini` или `pyproject.toml`  
 Уровни логирования:  
-1. ERROR
-2. WARNING  
-3. INFO  
-4. DEBUG  
-5. CRITICAL  
+1. CRITICAL
+2. ERROR
+3. WARNING  
+4. INFO  
+5. DEBUG   
 
 И далее это так же добавляется в код:  
 ```python
