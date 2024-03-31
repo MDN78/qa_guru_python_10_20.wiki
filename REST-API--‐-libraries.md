@@ -19,12 +19,20 @@ allure.attach(body=json.dumps(response.json(), indent=4), name="response",
                       attachment_type=allure.attachment_type.JSON, extension='json')
 ```  
 ## Логирование консоли  
-Нужно добавить в конфигурационный файл следующие параметры:  
+Нужно добавить в конфигурационный файл следующие параметры в файл `pyrest.ini`:  
 ```
 [pytest]
 log_cli = 1
 log_level = INFO
 ```  
+Для файла `pyproject.toml` прописывается следующим образом  
+```python
+[tool.pytest.ini_options]
+log_cli = true
+log_cli_level = "INFO"
+```  
+
+
 И далее это так же добавляется в код:  
 ```python
 logging.debug(to_curl(response.request))
