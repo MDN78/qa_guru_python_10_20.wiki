@@ -38,6 +38,12 @@ log_cli_level = "INFO"
 logging.debug(to_curl(response.request))
 logging.info(f'status code: {response.status_code}')
 ```  
+Как вариант когда надо подробный log file можно выводить в лог всю информацию:  
+```python
+logging.info(to_curl(response.request))
+```  
+
+
 [Хороший разбор по log-cli](https://stackoverflow.com/questions/4673373/logging-within-pytest-tests)  
 
 Итоговый файл с логированием и включением в отчет allure может выглядеть следующим образом:  
