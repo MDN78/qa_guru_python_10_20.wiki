@@ -38,4 +38,5 @@ log_cli_level = "INFO"
 logging.debug(to_curl(response.request))
 logging.info(f'status code: {response.status_code}')
 ```  
+[Хороший разбор по log-cli](https://stackoverflow.com/questions/4673373/logging-within-pytest-tests)  
 
