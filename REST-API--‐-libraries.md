@@ -25,4 +25,9 @@ allure.attach(body=json.dumps(response.json(), indent=4), name="response",
 log_cli = 1
 log_level = INFO
 ```  
+И далее это так же добавляется в код:  
+```python
+logging.debug(to_curl(response.request))
+logging.info(f'status code: {response.status_code}')
+```  
 
