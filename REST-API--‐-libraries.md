@@ -1,5 +1,5 @@
 ## Используемые библиотеки  
-Библиотека `cutlify`  - позволяет считывать данные с response в формате curl  
+Библиотека `cutlify`  - позволяет считывать данные с response в формате curl, которую потом можно использовать например через запрос в Postman  
 Установить через poetry и далее вызвать в файле 
 `from curlify import to_curl`  
 И можно использовать эти данные добавив в allure report  
@@ -13,5 +13,9 @@ def post_reqres(url, **kwargs):
         allure.attach(body=curl, name="curl", attachment_type=allure.attachment_type.TEXT, extension='txt')
         return response
 ```  
-  
+Так же можно получить ответ в виде json файла, для этого используем библиотеку `json` и функцию `json.dumps`  
+```python
+allure.attach(body=json.dumps(response.json(), indent=4), name="response",
+                      attachment_type=allure.attachment_type.JSON, extension='json')
+```  
 
